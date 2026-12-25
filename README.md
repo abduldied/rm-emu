@@ -9,10 +9,10 @@
 
 ## Project Progress
 
-```text
-Local Prototype   [██████████████░░░░░░]  70%
-Public Release    [████████░░░░░░░░░░░░]  40%
-```
+| Milestone | Progress | Status |
+| :--- | :---: | :--- |
+| **Local Prototype** | ![70%](https://geps.dev/progress/70?dangerColor=000000&warningColor=333333&successColor=000000) | Video live, tuning Safari audio & pad |
+| **Public Release** | ![40%](https://geps.dev/progress/40?dangerColor=000000&warningColor=333333&successColor=000000) | VPS / HTTPS / TURN planned |
 
 ## Screenshots
 
